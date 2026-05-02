@@ -1,0 +1,17 @@
+# 環境変数（APIキーを含む）
+.env
+
+# Python キャッシュ
+__pycache__/
+*.pyc
+*.pyo
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Streamlit キャッシュ
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
